@@ -1,0 +1,19 @@
+{
+  "name": "ga4-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production GA4 MCP server for Herbal Hills — replaces Windsor.ai for GA4 data",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "express": "^4.21.2",
+    "zod": "^3.25.76"
+  }
+}
